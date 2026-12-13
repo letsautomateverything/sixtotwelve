@@ -1,0 +1,8 @@
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,Inter,system-ui,sans-serif;background:#F5F7FA;color:#0F172A;line-height:1.55}
+main{max-width:720px;margin:0 auto;padding:48px 20px 64px}
+header a{color:#0F172A;text-decoration:none;font-weight:700;font-size:20px}
+nav{display:flex;gap:16px;margin:8px 0 32px;flex-wrap:wrap}nav a{color:#2F54EB;text-decoration:none;font-weight:600}
+h1{font-size:32px;line-height:1.2;margin:0 0 8px}h2{font-size:19px;margin:28px 0 6px}
+p,li{color:#1E293B}.muted{color:#475569;font-size:14px}a{color:#2F54EB}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:16px 18px;margin:16px 0}
+footer{margin-top:48px;color:#475569;font-size:14px}
